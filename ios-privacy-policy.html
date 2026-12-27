@@ -31,7 +31,7 @@
 <p class="updated"><a href="https://fit.dugoutapps.live/">← fit. website</a></p>
 
 <h1>Privacy Policy for fit. (iOS)</h1>
-<p class="updated"><strong>Last updated:</strong> October 8, 2026</p>
+<p class="updated"><strong>Last updated:</strong> December 27, 2026</p>
 
 <p>This Privacy Policy describes how the fit. mobile application ("fit.", "we", "us", or "our") collects, uses, stores, and shares information when you use our iOS application (the "App"). By using fit., you agree to the practices described below.</p>
 
@@ -51,16 +51,30 @@
   <li><strong>Wardrobe items</strong> — a cut-out image of each garment you keep, with a short description (for example its colour, pattern, fabric and occasion).</li>
   <li><strong>Messages to Aira</strong> — the questions you send to Aira, the in-app stylist, and her replies, stored so your conversation is there when you return.</li>
   <li><strong>Your Colours photo</strong> — the one photo you choose for a colour reading, and the colour card made from it.</li>
+  <li><strong>Reports</strong> — if you report something the AI made, we store the reason you pick, any note you write, and a copy of what you reported (for a reply from Aira, its text), so we can review it.</li>
   <li><strong>Purchases</strong> — when you buy a try-on pack or subscribe to fit. plus, Apple sends us a signed transaction record (the product, purchase and expiry dates, and a transaction ID) so we can give your account what you bought. Apple processes the payment; we never see your card or payment details.</li>
 </ul>
 
 <h3>2.2 Information collected automatically</h3>
 <ul>
-  <li><strong>Network logs</strong> — minimal request metadata (timestamps, response codes, IP address) is logged by our backend hosting provider for short-term operations and abuse prevention. The App contains <strong>no analytics, advertising, or crash-reporting SDKs</strong>.</li>
-  <li><strong>Product usage events</strong> — our server records events such as "a try-on started" or "a colour reading finished", linked to your account ID, with our analytics provider (PostHog) so we can understand which features are used and fix what breaks. These events contain no photos and no message text.</li>
+  <li><strong>Network logs</strong> — minimal request metadata (timestamps, response codes, IP address) is logged by our backend hosting provider for short-term operations and abuse prevention. The App contains <strong>no advertising or crash-reporting SDKs</strong>.</li>
+  <li><strong>Product usage events</strong> — we record how the App is used so we can understand which features help and fix what breaks. Our server records events such as "a try-on started" or "a colour reading finished". From version 1.0.7, the App also sends events itself. Both go to our analytics provider, PostHog. The events the App sends cover:
+    <ul>
+      <li>opening and leaving the App, the screens you visit and certain buttons you tap;</li>
+      <li>your progress through onboarding, and whether signing in worked (the method and an error code, never your email address);</li>
+      <li>try-ons, wardrobe, outfits and Your Colours: for example that a try-on started or failed, how many clothes you kept, which starter garment you picked, or the name of the shop a product link came from (not the link itself);</li>
+      <li>Aira: that a message was sent or answered, how many items were attached, what kind of cards she replied with and how long it took;</li>
+      <li>purchases: that you saw an offer, started, finished or cancelled a purchase, which product it was, and the answer you pick if we ask what stopped you;</li>
+      <li>that you reported something the AI made, and the reason you picked.</li>
+    </ul>
+    Each event from the App also carries the time, a random session ID, your app version, iOS version, device type (such as "Mobile") and language and region setting. Events are linked to a random ID until you sign in, and then to your account ID, which also links the earlier events to your account. These events contain <strong>no photos, no message text, no name and no email address</strong>.</li>
+  <li><strong>IP address and approximate location</strong> — when the App sends usage events, PostHog receives your device's IP address and estimates an approximate location from it, such as your city, region and country. We do not ask for location permission and never collect your precise (GPS) location.</li>
+  <li><strong>Push token</strong> — if notifications are set up on your device, Apple and Google's Firebase Cloud Messaging give the App a token that lets us send notifications to it. We store it with your account.</li>
 </ul>
 
-<p>We <strong>do not</strong> collect: precise or coarse location, contacts, calendar, health data, payment card details, microphone audio, browsing history outside the App, or any advertising identifier. We do not track you across other companies' apps or websites.</p>
+<p><strong>Turning usage data off:</strong> in the App's settings, switch off <strong>Share usage data</strong>. The App then stops sending usage events and discards any still waiting on your device. Our server still records the limited events described above when it carries out something you asked for, such as a try-on.</p>
+
+<p>We <strong>do not</strong> collect: precise location, contacts, calendar, health data, payment card details, microphone audio, browsing history outside the App, or any advertising identifier. We do not track you across other companies' apps or websites.</p>
 
 <h2>3. How we use your information</h2>
 <ul>
@@ -72,8 +86,9 @@
   <li>Create Your Colours from the photo you choose, after you have given your permission in the App.</li>
   <li>Deliver try-on packs and fit. plus subscriptions you buy through the App Store, and keep your plan's limits in step with your subscription.</li>
   <li>Store your generated try-ons so your wardrobe persists across sessions.</li>
-  <li>Send you a local notification on your device when a try-on you started finishes (only if you grant notification permission).</li>
-  <li>Operate, maintain, debug, and improve the App.</li>
+  <li>Send you notifications, for example when a try-on you started finishes (only if you grant notification permission).</li>
+  <li>Review content you report.</li>
+  <li>Understand how the App is used, and operate, maintain, debug, and improve it.</li>
   <li>Detect and prevent abuse, fraud, and policy violations.</li>
   <li>Comply with legal obligations.</li>
 </ul>
@@ -93,6 +108,7 @@
 <h2>5. Photo retention and deletion</h2>
 <p>Photos you upload (your selfie, garment images, AI-generated try-on results, wardrobe cut-outs and your colour card) remain stored on our servers until you delete them or delete your account. You can delete any individual photo or look at any time from inside the App. You can delete your entire account from the in-app settings sheet or by emailing <strong>samyakjain269@gmail.com</strong> with the subject "Delete my fit. account".</p>
 <p>When you request account deletion, all account-linked photos and try-on records are removed from our active systems within <strong>30 days</strong>. Anonymous, aggregated metrics that do not identify you may be retained indefinitely.</p>
+<p><strong>Reports</strong> are kept even if you later delete the item you reported, and are removed when you delete your account. <strong>Usage events</strong> already held by PostHog are not removed automatically when you delete your account. Email <strong>samyakjain269@gmail.com</strong> and we will delete the ones linked to you.</p>
 <p>For details on what is deleted and what may be briefly retained, see our <a href="delete-account.html">Delete your account</a> page.</p>
 
 <h2>6. How we share information</h2>
@@ -102,7 +118,8 @@
   <tr><td>Supabase</td><td>Authentication, database, and file storage for your photos</td><td>Email address, user ID, your account records (try-ons, wardrobe items, Aira conversations, purchases), and your uploaded photos and garment images</td></tr>
   <tr><td>Cloudflare (R2 storage)</td><td>File storage for your photos, try-on images and wardrobe cut-outs</td><td>Your uploaded photos, garment images, AI-generated try-on images and wardrobe cut-outs</td></tr>
   <tr><td>Apple (App Store purchases)</td><td>Processes payments for try-on packs and fit. plus, and tells us about renewals, cancellations and refunds</td><td>We receive the transaction record described in Section 2.1. Apple handles all payment details.</td></tr>
-  <tr><td>PostHog</td><td>Product analytics from our server</td><td>Your account ID and product usage events (Section 2.2). No photos or message text.</td></tr>
+  <tr><td>PostHog</td><td>Product analytics from the App and our server</td><td>Your account ID or a random ID, product usage events, device details, IP address and the approximate location estimated from it (Section 2.2). No photos, message text, name or email address.</td></tr>
+  <tr><td>Google (Firebase Cloud Messaging) and Apple (push notifications)</td><td>Deliver notifications to your device</td><td>Your device's push token and the content of the notification</td></tr>
   <tr><td>Apple (Sign in with Apple)</td><td>Optional first-party sign-in; Apple verifies your identity and returns an identity token to us</td><td>Your Apple account email or private-relay address, and name if you choose to share it (only if you choose Sign in with Apple)</td></tr>
   <tr><td>Google (Sign in with Google)</td><td>Optional third-party sign-in; Google verifies your identity and returns an ID token to us</td><td>Your Google account email and name (only if you choose Sign in with Google)</td></tr>
   <tr><td>Railway</td><td>Backend application hosting</td><td>API request metadata (timestamps, IP address, response codes)</td></tr>
@@ -141,7 +158,7 @@
   <tr><td>Camera</td><td>(Optional) take a full-body photo of yourself or capture a garment</td></tr>
   <tr><td>Photo Library</td><td>(Optional) pick an existing photo of yourself or a garment to upload</td></tr>
   <tr><td>Add to Photos</td><td>(Optional) save a generated try-on image to your photo library when you choose</td></tr>
-  <tr><td>Notifications</td><td>(Optional) send a local notification on your device when your try-on finishes</td></tr>
+  <tr><td>Notifications</td><td>(Optional) send you notifications, such as when your try-on finishes</td></tr>
 </table>
 <p>You may grant or revoke any of these permissions in the iOS Settings app; the relevant feature will simply not be available.</p>
 
